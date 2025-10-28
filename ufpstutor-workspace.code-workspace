@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../ufpstutorbe-master"
+		},
+		{
+			"path": "../ufpstutoragente-master"
+		}
+	],
+	"settings": {}
+}
